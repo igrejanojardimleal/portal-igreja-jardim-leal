@@ -1778,7 +1778,7 @@ window.IGREJA_DATA =  {
       "category": "Hinário — Volume 2",
       "key": "",
       "time": "",
-      "author": "Não informado no documento",
+      "author": "Ana Iza Castro de Souza da Silva",
       "lyrics": "Tenho eu autoridade nos céus e na Terra.\nPara mim nada é impossível pois é meu o poder.\nEstendo as minhas mãos para te abençoar no meu trono de glória\nEstou pronto a te escutar.\nCORO\nSou o caminho, sou a verdade e a vida, sou teu Deus\nte amigo, Eu estou contigo,\nSou tua salvação e a resposta certa se meu nome clamar.\nA sua luta está tão grande e sua força acabou\nEu entro nessa luta agora pra te defender, acalmo a tempestade e a fúria do mar.\nSegura firme em minhas mãos, vou vencer por você",
       "chords": "",
       "source": "Novo Hinário Volume 2 (documento enviado pela igreja)"
@@ -1790,7 +1790,7 @@ window.IGREJA_DATA =  {
       "category": "Hinário — Volume 2",
       "key": "",
       "time": "",
-      "author": "Não informado no documento",
+      "author": "Ana Iza Castro de Souza da Silva",
       "lyrics": "O silêncio de Deus não é sinal que ele esqueceu de ti.\nEle está contemplando tua dor jamais te deixou\nO silêncio de Deus é ele demonstrando todo seu amor,\nVocê pode não ver…. Mais a resposta irá vir…. Do silêncio.\nCORO\nÉ no silêncio que o Senhor irá fazer o impossível acontecer\nNo teu viver, ele nunca mudou é só você crer\nentão verás acontecer\nO silêncio de Deus é a sala de espera pra você,\nÉ Ele trabalhando então espera no silêncio\nDeus trabalha em teu favor então confia,\nQue um verdadeiro vencedor irá nascer do silêncio.",
       "chords": "",
       "source": "Novo Hinário Volume 2 (documento enviado pela igreja)"
@@ -1814,7 +1814,7 @@ window.IGREJA_DATA =  {
       "category": "Hinário — Volume 2",
       "key": "",
       "time": "",
-      "author": "Não informado no documento",
+      "author": "Ana Iza Castro de Souza da Silva",
       "lyrics": "Nada me afastará do seu amor o Rei\nPois comigo vai na caminhada\nLonga cheia de espinhos mais com o Senhor vou Chegar.\nNas ruas de ouro brevemente estarei com meus irmãos subirei cantando\npra Jerusalém cidade de Deus.\nCORO\nEstou sentindo em meu coração, uma grande alegria de servir a Cristo\nCom os irmãos, pois foi aqui neste belo lugar, que aprendi a viver segundo a palavra do Senhor Jeová\nSinto sua presença Deus em cada passo que dou, pois sei que deste mundo sairemos cantando até chegar lá no céu.\nNo meu passado eu sei que em meu coração não havia paz,\nPois faltava a palavra de luz do evangelho para me libertar,\nAgora eu compreendo que sua palavra me fez renascer,\nPois com esta Igreja aprendi a viver em santidade com Deus.",
       "chords": "",
       "source": "Novo Hinário Volume 2 (documento enviado pela igreja)"
@@ -1970,7 +1970,7 @@ window.IGREJA_DATA =  {
       "category": "Hinário — Volume 2",
       "key": "",
       "time": "",
-      "author": "Não informado no documento",
+      "author": "Ana Iza Castro de Souza da Silva",
       "lyrics": "Na casa do Oleiro o barro sou eu\nMolda-me Senhor conforme o teu querer\nNa tua oficina transforma o meu ser\nQuebra e me refaz, renova o meu viver\nChegando a tua casa, eu sinto o teu poder\nMe amassa e faz o que queres, Oleiro estou aqui\nE na roda do Oleiro sou transformado\nEm cada toque teu Oleiro sou restaurado\nE dentro da fornalha sou purificado\nPara ser um vaso por Deus abençoado",
       "chords": "",
       "source": "Novo Hinário Volume 2 (documento enviado pela igreja)"
