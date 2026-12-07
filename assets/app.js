@@ -105,13 +105,29 @@
     chosenVocalVersions.set(num,style);
     try{localStorage.setItem(VOICE_KEY,JSON.stringify(Object.fromEntries(chosenVocalVersions)));}catch(_){}
   }
+  // Quando o tom original não foi registrado, a primeira nota de acorde
+  // é usada SOMENTE como referência de intervalo, jamais como tonalidade confirmada.
+  function firstChordReference(chords){
+    if(!transposer)return '';
+    for(const line of String(chords||'').split('\n')){
+      const tokens=line.trim().split(/[\s|]+/).filter(Boolean);
+      if(!tokens.length || !tokens.every(token=>Boolean(transposer.chordInfo(token))))continue;
+      const first=transposer.chordInfo(tokens[0]);
+      return transposer.NOTES[first.root];
+    }
+    return '';
+  }
   function getActiveChordVersion(song){
     const options=song?.voiceVariants;
     const requested=chosenVocalVersions.get(song?.number)||'tenor_baixo_contralto';
     const chosen=options?.[requested]||options?.tenor_baixo_contralto;
+    const chords=String(chosen?.chords||song?.chords||'');
+    const declared=String(chosen?.key||song?.key||'');
+    const referenceOnly=!transposer?.keyInfo(declared) && Boolean(chords.trim());
     return {
-      chords:String(chosen?.chords||song?.chords||''),
-      key:String(chosen?.key||song?.key||''),
+      chords,
+      key:referenceOnly?(firstChordReference(chords)||''):declared,
+      referenceOnly,
       label:chosen?(VOCAL_LABELS[requested]||VOCAL_LABELS.tenor_baixo_contralto):''
     };
   }
@@ -175,10 +191,10 @@
       select.disabled=!canTranspose;
       select.value=canTranspose?transposer.NOTES[selected.index]:'';
     }
-    $('transpose-original').textContent='Tom da versão: '+(original ? transposer.LABELS[original.index]+(original.minor?' menor':'') : 'a confirmar');
+    $('transpose-original').textContent=current.referenceOnly ? 'Nota de referência: '+(original ? transposer.NOTES[original.index] : 'não identificada')+' (tom original não informado)' : 'Tom da versão: '+(original ? transposer.LABELS[original.index]+(original.minor?' menor':'') : 'a confirmar');
     for(const id of ['transpose-down','transpose-up','transpose-reset']) $(id).disabled=!canTranspose;
     setText('transpose-status',canTranspose
-      ? 'Cifra preparada pela regência. O transpositor evita deslocar acordes das sílabas originais.'
+      ? (current.referenceOnly?'Tom original não cadastrado. O seletor altera os acordes por intervalos a partir da primeira nota de referência; não identifica a tonalidade da música.':'Cifra preparada pela regência. O transpositor evita deslocar acordes das sílabas originais.')
       : 'Para transpor, é necessário um tom válido e acordes reconhecíveis.');
     if(canTranspose) {
       const aligned=transposer.transpose(current.chords,current.key,select.value);
@@ -187,12 +203,12 @@
         if(select)select.value=transposer.NOTES[original.index];
         renderSongContent(current.chords);
         setText('transpose-status','Este tom deslocaria algum acorde da sílaba original. A cifra do maestro foi mantida no tom da versão.');
-        setText('song-dialog-subtitle','Tom '+current.key+' • '+(current.label?current.label+' • ':'')+selectedSong.author);
+        setText('song-dialog-subtitle',(current.referenceOnly?'Referência de transposição ':'Tom ')+current.key+' • '+(current.label?current.label+' • ':'')+selectedSong.author);
         return;
       }
       renderSongContent(aligned);
       const changed=original.index!==selected.index;
-      setText('song-dialog-subtitle','Tom '+current.key+(changed?' → '+transposer.NOTES[selected.index]:'')+' • '+(current.label?current.label+' • ':'')+selectedSong.author);
+      setText('song-dialog-subtitle',(current.referenceOnly?'Referência de transposição ':'Tom ')+current.key+(changed?' → '+transposer.NOTES[selected.index]:'')+' • '+(current.label?current.label+' • ':'')+selectedSong.author);
     }
   }
 
@@ -705,7 +721,7 @@
     const activeCifra=getActiveChordVersion(selectedSong);
     setText('song-dialog-title', `${String(selectedSong.number).padStart(2,'0')} — ${selectedSong.title}`);
     setText('song-dialog-eyebrow', dialogMode === 'cifra' ? 'CIFRA DO LOUVOR' : 'LETRA DO LOUVOR');
-    setText('song-dialog-subtitle', inlineApproved ? `Cifra oficial aprovada • ${selectedSong.author}` : (dialogMode === 'cifra' ? (activeCifra.chords ? `Tom ${activeCifra.key || 'a confirmar'} • ${selectedSong.author}` : 'Cifra em preparação • envie a cifra para a equipe') : `Hinário Pedacinho do Céu • ${selectedSong.author}`));
+    setText('song-dialog-subtitle', inlineApproved ? `Cifra oficial aprovada • ${selectedSong.author}` : (dialogMode === 'cifra' ? (activeCifra.chords ? `${activeCifra.referenceOnly?'Referência de transposição':'Tom'} ${activeCifra.key || 'a confirmar'} • ${selectedSong.author}` : 'Cifra em preparação • envie a cifra para a equipe') : `Hinário Pedacinho do Céu • ${selectedSong.author}`));
     renderSongContent(inlineApproved ? '' : (dialogMode==='cifra' ? (activeCifra.chords || 'Ainda não recebemos a cifra deste hino.\\n\\nA letra está disponível na aba “Letra”.') : (selectedSong.lyrics || 'Letra ainda não cadastrada.')));
     applyToneToDialog();
     if(inlineApproved){
