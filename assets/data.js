@@ -1730,7 +1730,7 @@ window.IGREJA_DATA =  {
       "category": "Hinário — Volume 2",
       "key": "",
       "time": "",
-      "author": "Ana Isa",
+      "author": "Ana Iza Castro de Souza da Silva",
       "lyrics": "No monte caveira, onde Jesus foi crucificado,\nEra um lugar de agonia, Jesus passou por meus pecados,\nNessa hora Jesus foi abandonado, por quem Ele mais amava,\npor quem o chamava de amigo.\nO meu Jesus morreu naquela amarga cruz\nPor quem não merecia, Ele se entregou para salvar..\nMais ao terceiro dia aquele túmulo se abriu\ne meu Jesus ressuscitou, venceu a morte o Rei dos reis.\nMeu Jesus ressuscitou, meu Jesus ressuscitou,\nE um dia voltará, ai daquele que não vigiar\nO meu Jesus morreu, mais hoje vivo está,\nNo momento glorioso o meu Jesus aparecerá\nCORO\nE os salvos na glória irão cantar alegremente,\nCantarão Santo Santo ao que reina para sempre.\nJesus meu salvador fiel.",
       "chords": "",
       "source": "Novo Hinário Volume 2 (documento enviado pela igreja)"
@@ -1802,7 +1802,7 @@ window.IGREJA_DATA =  {
       "category": "Hinário — Volume 2",
       "key": "",
       "time": "",
-      "author": "ANA ISA",
+      "author": "Ana Iza Castro de Souza da Silva",
       "lyrics": "Ninguém, vai impedir quando o meu Deus agir,\nNinguém fecha a porta que Ele abriu.\nNinguém impede a mão do Senhor de tocar,\nnaquele que Ele chamou para ser servo Seu.\nEle tira todo impedimento, da vitória em meio ao tormento\nTe escolheu e te capacitou, para ser mais que um vencedor.\nCORO\nQuando Ele chega transforma o ambiente, e fala contigo bem pessoalmente\nDestrói os planos do inimigo é Deus de renovo e está aqui.\nQueimando o pecado e limpando o vaso para ser usado por ele hoje aqui.",
       "chords": "",
       "source": "Novo Hinário Volume 2 (documento enviado pela igreja)"
@@ -1826,7 +1826,7 @@ window.IGREJA_DATA =  {
       "category": "Hinário — Volume 2",
       "key": "",
       "time": "",
-      "author": "ANA ISA",
+      "author": "Ana Iza Castro de Souza da Silva",
       "lyrics": "Espirito Santo de Deus, consolador amigo.\nEspirito Santo de Deus, que intercede por mim\nCom gemidos inexprimíveis.\nAmigo Espírito Santo, estou aqui\nFaz morada dentro de mim\nSou um vaso imperfeito que preciso ser moldado.\nO teu toque em minha vida me amigo Espírito Santo, me faz transbordar.\nSanto Espírito Consolador me amigo fiel,\nCom a sua presença em minha vida sou cheio de unção,\nVem queimar dentro de mim todo mal\nE transforma o meu coração.\nEspírito Santo, espírito Santo.",
       "chords": "",
       "source": "Novo Hinário Volume 2 (documento enviado pela igreja)"
@@ -1838,7 +1838,7 @@ window.IGREJA_DATA =  {
       "category": "Hinário — Volume 2",
       "key": "",
       "time": "",
-      "author": "ANA ISA",
+      "author": "Ana Iza Castro de Souza da Silva",
       "lyrics": "Pare de pensar, que seu problema é maior que seu Deus\nComece a crer, mesmo que ainda seu olho não viu\nDeus vai agir, a benção vai vir.\nPare de pensar que sua vida já chegou ao fim\nComece a crer, pois o teu Deus nunca te esqueceu, Ele está aqui\nLutando por ti. Apenas espera.\nO tempo do milagre chegou\nO tempo do choro acabou\nVocê não precisa ver, você só precisa crer…\nO tempo do sofrer terminou, se alegra porque a chuva voltou\nCreia no milagre porque, o melhor do seu Deus é pra você.\nVoarás como a águia e verás o que Deus preparou para te entregar.\nVais receber o abraço de Deus e ver o milagre acontecer.\nNão há quem impeça.\nReceba pois chegou sua promessa.",
       "chords": "Eb                                          Ab\nPare de pensar, que seu problema é maior que seu Deus\n        Eb                              Ab\nComece a crer, mesmo que ainda seu olho não viu\n          Bb\nDeus vai agir, a benção vai vir.\nEb                                  Ab\nPare de pensar que sua vida já chegou ao fim\n        Eb                               Ab           Bb\nComece a crer, pois o teu Deus nunca te esqueceu, Ele está aqui\n                       C\nLutando por ti. Apenas espera.\n                    Dm\nO tempo do milagre chegou\n          C       Bb\nO tempo do choro acabou\n          F/A  Gm                  C       F\nVocê não precisa ver, você só precisa crer…\n                                         C       Bb\nO tempo do sofrer terminou, se alegra porque a chuva voltou\n          F/A     Gm                Bb/C         F\nCreia no milagre porque, o melhor do seu Deus é pra você.\nBb                                      F           Bb\nVoarás como a águia e verás o que Deus preparou para te entregar.\n              Dm                    F          Bb\nVais receber o abraço de Deus e ver o milagre acontecer.\n             C\nNão há quem impeça.\n Bb           C         F\nReceba pois chegou sua promessa.",
       "source": "Novo Hinário Volume 2 (documento enviado pela igreja)"
@@ -1862,7 +1862,7 @@ window.IGREJA_DATA =  {
       "category": "Hinário — Volume 2",
       "key": "",
       "time": "",
-      "author": "ANA ISA",
+      "author": "Ana Iza Castro de Souza da Silva",
       "lyrics": "É maravilha meu irmão, é maravilha,\nÉ maravilha tudo que meu Jesus fez,\nSalvou minha alma me deu a vida\nCom Espírito Santo me batizou.\nHoje sou salvo que maravilha,\nÉ jubiloso sei que para o céu eu vou.\nJesus um dia passando em Naim,\nViu uma mulher que chorava sem parar\nPois que se filho havia falecido, mais Jesus Cristo\nfez o morto ressuscitar.\nJesus um dia passando em Jericó\nViu um cego que rogava seu favor\nJesus Cristo filho de Davi\nMisericórdia tenhas compaixão de mim.",
       "chords": "",
       "source": "Novo Hinário Volume 2 (documento enviado pela igreja)"
@@ -1874,7 +1874,7 @@ window.IGREJA_DATA =  {
       "category": "Hinário — Volume 2",
       "key": "",
       "time": "",
-      "author": "ANA ISA",
+      "author": "Ana Iza Castro de Souza da Silva",
       "lyrics": "Eram dez virgens, à quase meia-noite todas esperavam o noivo chegar\nAs cinco prudentes preparadas estavam com suas lamparinas a brilhar\nAs cinco insensatas não se prepararam, e a luz já se apagava\nMas a meia-noite ouviu-se um clamor: O noivo vem aí!\nE as prudentes que estavam preparadas com o noivo puderam subir\nE as insensatas com suas lamparinas apagadas pelo noivo foram deixadas\nCORO\nO noivo vem, o noivo vem estejam preparados\nO noivo vem, o noivo vem, por Ele eu quero ser levado\nQue a Igreja esteja preparada para o Noivo encontrar\nE o que tens meu irmão preparado parado para o Noivo apresentar?\nPois o Noivo vem, sim o Noivo vem, meu irmão esteja preparado.",
       "chords": "        A                                                 E\nEram dez virgens, à quase meia-noite todas esperavam o noivo chegar\n                                                   D\nAs cinco prudentes preparadas estavam com suas lamparinas a brilhar\n                                                A\nAs cinco insensatas não se prepararam, e a luz já se apagava\n                             D               E\nMas a meia-noite ouviu-se um clamor: O noivo vem aí!\n                            D                    A\nE as prudentes que estavam preparadas com o noivo puderam subir\n          A/E                        D                      A\nE as insensatas com suas lamparinas apagadas pelo noivo foram deixadas\nCORO\n        E           D             A\nO noivo vem, o noivo vem estejam preparados\n        E           D                      A\nO noivo vem, o noivo vem, por Ele eu quero ser levado\n                                            E\nQue a Igreja esteja preparada para o Noivo encontrar\n        A                D                            E\nE o que tens meu irmão preparado parado para o Noivo apresentar?\n                             D                      A\nPois o Noivo vem, sim o Noivo vem, meu irmão esteja preparado.",
       "source": "Novo Hinário Volume 2 (documento enviado pela igreja)"
@@ -1910,7 +1910,7 @@ window.IGREJA_DATA =  {
       "category": "Hinário — Volume 2",
       "key": "",
       "time": "",
-      "author": "Ana Isa",
+      "author": "Ana Iza Castro de Souza da Silva",
       "lyrics": "Jerusalém, Terra adorada onde não há tristeza nem dor.\nJerusalém, Terra adorada onde não há e não haverá tristeza nem dor\nI\nJerusalém, Cidade Santa, rua de ouro onde eu vou morar\nNão haverá choro nem dor, pra sempre estaremos nos braços de Deus em Jerusalém\nII\nRuas de ouro, cidade Santa, caminharemos ao lado do Mestre\nE habitaremos em eterna paz, pra sempre estaremos nos braços de Deus em Jerusalém",
       "chords": "      C             F           C              G\nJerusalém, Terra adorada onde não há tristeza nem dor.\n      C            F            C  Am      Dm    G          C    F  C\nJerusalém, Terra adorada onde não há e não haverá tristeza nem dor\nI\n       C         F          C   Am             G\nJerusalém, Cidade Santa, rua de ouro onde eu vou morar\n       C           F                C       Am       Dm      G     C    F  C\nNão haverá choro nem dor, pra sempre estaremos nos braços de Deus em Jerusalém\nII\n        C          F           C    Am           G\nRuas de ouro, cidade Santa, caminharemos ao lado do Mestre\n       C             F                C       Am        Dm      G    C\nE habitaremos em eterna paz, pra sempre estaremos nos braços de Deus em Jerusalém",
       "source": "Novo Hinário Volume 2 (documento enviado pela igreja)"
@@ -1958,7 +1958,7 @@ window.IGREJA_DATA =  {
       "category": "Hinário — Volume 2",
       "key": "",
       "time": "",
-      "author": "ANA ISA",
+      "author": "Ana Iza Castro de Souza da Silva",
       "lyrics": "O dia tão sonhado que aguardo\nO arrebatamento vai chegar\nE com os anjos lá no céu, eu vou cantar\nPois Cristo breve vem pra nos levar.\nCORO\nVEM!    Vestido de branco\nVem! Cheio de poder.\nVem! Rodeado de Glória\nEle vem me buscar e para o céu me levar.   2X",
       "chords": "",
       "source": "Novo Hinário Volume 2 (documento enviado pela igreja)"
