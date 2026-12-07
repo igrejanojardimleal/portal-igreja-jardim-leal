@@ -26,17 +26,17 @@ window.IGREJA_TRANSPOSE = (() => {
   }
   function chordInfo(raw){
     const s=String(raw||'').replace(/♯/g,'#').replace(/♭/g,'b');
-    const m=s.match(/^([A-G](?:#|b)?)([^\s/]*?)(?:\/([A-G](?:#|b)?))?$/);
+    const m=s.match(/^([A-G](?:#|b)?)([^\s/]*?)(?:\/([A-G](?:#|b)?))?(\.)?$/);
     if(!m)return null;
     if(!/^(?:(?:maj|min|sus|dim|aug|add|omit|no|m|M)|[0-9]|[#b()+\-°ºøΔ])*$/i.test(m[2]))return null;
     const root=noteIndex(m[1]),bass=m[3]?noteIndex(m[3]):null;
     if(root===null||(m[3]&&bass===null))return null;
-    return {root,suffix:m[2],bass,hasBass:!!m[3]};
+    return {root,suffix:m[2],bass,hasBass:!!m[3],punctuation:m[4]||''};
   }
   function transposedChord(token,steps){
     const c=chordInfo(token);if(!c)return token;
     const next=idx=>NOTES[((idx+steps)%12+12)%12];
-    return next(c.root)+c.suffix+(c.hasBass?'/'+next(c.bass):'');
+    return next(c.root)+c.suffix+(c.hasBass?'/'+next(c.bass):'')+c.punctuation;
   }
   function chordLine(line){
     if(!line.trim())return false;
